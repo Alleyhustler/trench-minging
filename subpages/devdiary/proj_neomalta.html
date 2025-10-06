@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html>
+  
+<!-- Mirrored from daikonet.neocities.org/subpages/devdiary/proj_neomalta by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 06 Oct 2025 09:33:19 GMT -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to DAIKONET!">
+    <meta name="keywords" content="radishes">
+    <link rel="icon" href="../img/favicon.html" type="image/gif">
+    <link rel="stylesheet" href="../subpagestyle.css">
+    <title>DAIKONET</title>
+
+  </head>
+
+    <style>
+      * {
+        font-family: MS PGothic;
+        color: white;
+      }
+
+      .box {
+        border-top: 12px solid rgb(116, 87, 161);
+        margin: 15px;
+        padding: 8px;
+      }
+
+      .sectionhead {
+        background-color: black;;
+        color: rgb(255, 255, 255);
+        text-shadow: 4px 4px 2px rgb(65, 51, 78);
+        padding-left: 15px;
+        padding-right: 25px;
+        font-size: 1.8em;
+        position: relative; 
+        bottom: 58px;
+        right: 20px;
+        display: inline-block;
+        width: auto;
+        font-style: italic;
+        font-weight: 900;
+        
+      }
+
+      .content{
+        font-size: 1em;
+        color: white;
+        margin-top: -50px;
+      }
+
+      .rainbowanim {
+        animation: rainbow_animation 5s ease-in-out infinite;
+
+      }
+
+      a {
+        color: cyan;
+      }
+
+@keyframes rainbow_animation {
+    0% {
+        color:rgb(255, 67, 67);
+    }
+    20% {
+        color:rgb(255, 227, 67);
+    }
+    40% {
+        color: rgb(67, 255, 130);
+    }
+    60% {
+        color:rgb(67, 155, 255);
+    }
+    80% {
+        color:rgb(149, 67, 255);
+    }
+    100% {
+        color:rgb(255, 67, 155);
+    }
+}
+
+
+    </style>
+
+    <body style="background-image: url(../../img/bg/darktemple.gif)">
+      <div class="innercont" style="overflow: hidden; background-color: black; border: 4px inset rgb(63, 63, 63); margin: 8px; margin-top: 18px; margin-bottom: 18px;">
+      
+        <center>
+          <div style="width: 830px; height: 120px; background-image: url(../../img/bg/darktemple.gif); overflow: hidden; margin: 15px;">
+            <div style="width: 800px; height: 90px; margin: 12px; background-image: url(../../img/bg/daikoglobal3.png); border: 3px solid black;">
+              <img src="../../img/img_devdiary/header_neomalta.gif" style="width: 520px;">
+              <img src="../../img/img_devdiary/header_malta.png" style="float: right;">
+            </div>
+          </div>
+        </center>
+
+        <br>
+        <br>
+
+        <div class="box">
+          <p id="1" class="sectionhead">#01 - Life on Neo Kulasai</p>
+          <p class="content">
+            <div title="A screenshot of Cocona World for the FDS, not my game!" style="display: block; margin: 8px; margin-top: -12px; float: right;"><img src="../../img/img_devdiary/coconaworld.png">
+              <br>
+              <a href="http://www.hardcoregaming101.net/cocona-world/" target="_blank" style="font-size: 0.7em; color: cyan; display: inline-block;">Source: Hardcore Gaming 101</a>
+            </div>
+            Welcome to my development diary for my RPG Maker 2025 Game Jam entry, Neo Malta! It stars Malta if you can believe it, the green haired lady that I use all over my website as a mascot, and this is her 
+            licensed tie-in video game! We're very proud of her!
+            <br>
+            <br>
+            Neo Malta is meant to be a kind of virtual pet/raising sim with silly little minigames, primarily inspired by the Famicom Disk System game <span><a href="https://www.youtube.com/watch?v=Q7ewnBJnGKM" target="_blank">Cocona World</a></span>, and to a lesser-but-still-significant degree <span><a href="https://www.youtube.com/watch?v=-2wM07L5L5s" target="_blank">Tomodachi Life</a></span> and
+            <span><a href="https://www.youtube.com/watch?v=MaN5ppU7XYA" target="_blank">Wonder Project J</a></span>. You don't actually directly play as Malta, but rather control a cursor that Malta follows. Malta can interact with the game world by using the 1, 2, and 3 number keys to contextually 
+            interact with her surroundings, similar to an adventure game.
+            <br>
+            <br>
+            The premise (at least for this game jam version) is that an alien musician is coming to Malta's home, the space colony Neo Kulasai. The musician keeps a low profile and declines most interviews, but 
+            Malta is deeply infatuated with their music, and wants to use this rare opportunity to meet up, make a good impression and possibly... find love?
+            <br>
+            <img title="From left to right: Malta in her outfit for the Cuteness minigame, Corsica, and her scientist friend who I still don't have a name for." src="../../../raw.githubusercontent.com/DaikoNET/DaikoNET-Storage/refs/heads/main/gamedev/neomalta/01_characterdesigns.png?raw=true" style="display: block; margin: 8px; float: right; width: 400px;">
+            <br>
+            Unfortunately, Malta doesn't quite know where to start, being hapless about romance. She asks her friend Corsica, another robot, who will randomly suggest one of four traits Malta can work on to impress her idol: 
+            Cuteness, Fitness, Sociability, and Intellect. She'll also suggest a second trait to keep high, though it's a secondary priority, and the other two can be ignored, as long as they're above a 0. These traits can be 
+            trained by having Malta participate in some very basic minigames, one for each trait.
+            And thus the game begins!
+            <br>
+            <br>
+            The game takes place over 7 days, where Malta requests the player's help to work on these aspects of her personality while also balancing her more pressing needs, like sleep, food, and her general happiness.
+            Malta is a robot and requires charging in the form of sleep, which limits the activities she can do in one day. Letting Malta's energy drain completely causes her to power down, whereupon she wakes up 
+            the next day in her bed. Any activity will reduce her energy. Her hunger depletes constantly and isn't tied to any activities, and if you let it empty, Malta gets annoyed and walks herself to go get food, ignoring the player's inputs. 
+            Finally, her happiness is tied to another system: requests!
+            <br>
+            <img title="Early mockup for the UI. Notice how it doesn't match the other two, because I realized I should probably give slightly more of a shit while I still had time to plan" src="../../../raw.githubusercontent.com/DaikoNET/DaikoNET-Storage/refs/heads/main/gamedev/neomalta/01_uiconcept1.png?raw=true" style="display: block; margin: 8px; float: right; width: 260px;">
+            <br>
+            Occasionally, Malta will hail the player and request they do a certain activity that Malta wants to do: eating a certain food (which will alter her stats slightly, possibly to her detriment), playing a certain 
+            minigame, or otherwise asking the player to go out of their way to do something that she wants to do, even if it isn't an optimal use of time. Ignoring a request, repeating a minigame, or allowing her energy or 
+            hunger to drain completely will all reduce her happiness, and if it hits zero, she decides this whole thing isn't really worth it and the game ends.
+            <br>
+            <br>
+            The objective, naturally, is to have Malta's stats at their correct levels by the end of day 7. If they aren't, Malta feels too embarrassed and unready, staying home instead and leading to a game over.
+            <br>
+            <img title="The more concrete UI design, now with textbox" src="../../../raw.githubusercontent.com/DaikoNET/DaikoNET-Storage/refs/heads/main/gamedev/neomalta/01_uiconcept2.png?raw=true" style="display: block; margin: 8px; float: right; width: 260px;">
+            <br>
+            I have full confidence I can get this game in a playable state by the end of the jam. It really won't be that hard to program, and because of this gameplay loop of repeatedly interacting with the same 
+            content, I think mapping won't be a problem either, since the entire game essentially takes place in one big area. <span style="color: greenyellow">The theme of this game jam is "beyond expectations"</span>,
+            something I really struggled with as I was trying to come up with a concept for an entry. The original idea was that you play as a robot girl created by a professor who wanted to create the perfect omelette-making 
+            machine, only the girl can do anything except make omelettes. There was going to be a fishing minigame and maybe some kind of crane game, too. In the end, I remembered I already have a robot oc, and thought it 
+            would be more fun for me to construct a world for Malta. She's just been a mascot, so it'd be kind of nice to let people see what her personality is like and where she's from.
+            <br>
+            <img title="A concept for the stats screen, where Malta's progress can be tracked" src="../../../raw.githubusercontent.com/DaikoNET/DaikoNET-Storage/refs/heads/main/gamedev/neomalta/01_uiconcept3.png?raw=true" style="display: block; margin: 8px; float: right; width: 260px;">
+            <br>
+            Anyway, I believe my entry suits "beyond expectations", since the gameplay objective is all about helping Malta grow beyond her ordinary self. I picked 'Neo Malta' as a name because 1) I knew I wanted the space colony 
+            to be named "neo [something]" as a kind of reference to Linda3. 2) It's kind of like Neopets, which in turn is kind of like how the game plays, and 3) The focus of the game is on Malta hustling and grinding to 
+            improve herself, so it's like "New Malta" but future-y sounding. Incidentally, "Kulasai" is a country in the world I wanted to set all my games in. I did a lot of worldbuilding a for a tabletop rpg campaign a long time 
+            ago and decided that I like my projects to share a universe. There's no fantasy ttrpg flavor to Neo Malta or my other stuff like Net Sorcerer Yoruko, but. Yeah!
+            <br>
+            <br>
+            I think I'm going to try to create a development diary entry every three days, so that there are 10 by the end of the jam. See you all next time!
+            <br>
+            <br>
+            <center>
+              <img title="Unfinished map concept. I didn't get too much of this done before the jam began" src="../../../raw.githubusercontent.com/DaikoNET/DaikoNET-Storage/refs/heads/main/gamedev/neomalta/01_mapconcept.png?raw=true" style="width: 80%;">
+            </center>
+          </p>
+        </div>
+
+        <div class="box">
+          <p id="2" class="sectionhead">#02 - Malta Has Been Framed</p>
+          <p class="content">
+            Here is what I've accomplished in the three days since the jam started!
+            <br>
+            <img title="Please excuse the rancid placeholder assets and rancid tileset" src="../../../raw.githubusercontent.com/DaikoNET/DaikoNET-Storage/refs/heads/main/gamedev/neomalta/02_pathing.gif?raw=true" style="display: block; margin: 8px; float: right; width: 400px;">
+            <br>
+            As usual, I think it's really fun to give my RPG Maker games this large pc-98 inspired frame that contains the UI elements. The aesthetics of the user interface is something I guess I just really like
+            working on! Nothing particularly eventful happened while creating the frame asset, though I hemmed and hawed over the colors for the Neo Malta logo in the top left. 
+            <br>
+            <br>
+            Because the premise of this game is 
+            Malta asking the player to help guide her towards self improvement, I thought it was important to add a layer of disconnect between Malta and the player, so I opted for this Runescape-esque movement system that
+            I briefly mentioned in the last update. The player presses the interact key, whereupon Malta trots over to that spot. RPG Maker's default pathfinding is absolutely terrible (as in non-existent, if anything is 
+            blocking the most direct path to the target, she completely stops). I'd maybe try to fix it if I had the time, maybe having Malta check adjacent tiles when she can't move and try to move in an unblocked direction 
+            before continuing in her path or something, but instead I just added a failsafe where if Malta's X/Y position doesn't update within 5 seconds, Malta must not be able to reach where the player indicated and 
+            the event's loop terminates.
+            <br>
+            <img title="These are all probably too big to comfortably fit in the super limited screen space I allocated for the interaction icons... erm, gulp!" src="../../../raw.githubusercontent.com/DaikoNET/DaikoNET-Storage/refs/heads/main/gamedev/neomalta/02_interactconcepts.png?raw=true" style="display: block; margin: 8px; float: right; width: 400px;">
+            <br>
+            I also worked on some designs for the interaction icons at the bottom of the screen (as is visible in the gif, I just squished down my earliest concept doodles of them as placeholders lmao), and turning them 
+            into pixel art will probably be my next task. I'd like to spend the next three days of development finishing up my basic tileset (as you can see, it's an incomplete mess right now), creating a custom text box,
+            and doing some mapping. 
+            <br>
+            <br>
+            In my 11-ish years of being in the RPG Maker developer space, I really feel like I've learned that all this frivolous stuff like flashy UI is important to get done early. It helps make 
+            good screenshots and I think it's unfortunately true that the immediate spectacle of a screenshot is what makes people get interested in your project. I've known a lot of incredibly talented RPG Maker 
+            developers get more or less ignored despite having extremely creative game ideas or really impressive eventing because the art isn't being made the number one priority. It really sucks, but that's the 
+            world we live in, I guess. This is all probably obvious to most people though, of course something showy gets more attention. I guess I'm just rambling! Back to work!!!
+
+          </p>
+        </div>
+
+        <div class="box">
+          <p id="3" class="sectionhead">#03 - Interfacing With The World</p>
+          <p class="content">
+            I simultaneously feel like I've worked pretty hard and hardly worked at all...! The icons for the interfaction options at the bottom of the screen are all done, each taking about an hour and a half or so.
+            I felt pretty winded having done them all more or less back to back, but I managed to continue to work on other pixel art-related tasks like the tileset and a textbox that will later be getting some fancy 
+            animations.
+            <br>
+            <img title="The RTP cow is integral to Malta's backstory and will betray her in the 3rd act" src="../../../raw.githubusercontent.com/DaikoNET/DaikoNET-Storage/refs/heads/main/gamedev/neomalta/03_interacts.gif?raw=true" style="display: block; margin: 8px; float: right; width: 400px;">
+            <br>
+            I also finished the eventing for getting Malta to respond contextually to a nearby npc/object based on which interaction key you pressed (1 for talking, 2 for looking, 3 for using). Let me just say, 
+            it was a little more annoying than you'd think! If I'm going to talk you through my solution, I'd like to ask you to take a walk with me through the process of implementing this mechanic 
+            <span style="color: gray; font-size: 0.8em;">(people that don't use RPG Maker, maybe just skip ahead because I'm about to complain about specific engine quirks that may not be all that 
+            interesting)</span>.
+            <br>
+            <br>
+            So clearly, Malta needs to be adjacent to the thing she wants to interact with, so that when you press the key that makes her talk, she has something to face and talk to. In order for Malta to register 
+            that there's someone nearby, there has to be some condition that is being met to confirm to the engine that it's time to run the talking code. Naturally, you think "okay, well what kind of Event Triggers
+            are options?" and 'Player Touch' would seem to make plenty of sense; Malta has to be touching the object to interact with it, or possibly be standing ontop of some invisible event beneath her. Malta 
+            isn't the player though, the little cursor she follows is what you actually control. "Okay," you may then assume, "There's an 'Event Touch' trigger, that sounds tailor made for this situation!". Not quite!
+            'Event Touch' is for triggering commands when an <span style="font-style: italic;">event</span> touches the player, rather than the player touching the event. Since Malta is an event, that also means
+            'Action Button' is out of the question, though we knew that anyway since the interaction options are bound to 1, 2, and 3, as opposed to RPG Maker 2003's default interaction key (Z/Spacebar). When you're 
+            pressed for time during a game jam, "there is no easy, uncomplicated way to get the engine to recognize Malta is in the right spot" is not something you want to find out. So, now let's get to the technical
+            options!
+            <br>
+            <img title="I'm being so brave publicly sharing a snippet of my event code. Yeah, this could be formatted better, there's no need for the check to re-occur once for each direction ok I KNOWWWWW" src="../../../raw.githubusercontent.com/DaikoNET/DaikoNET-Storage/refs/heads/main/gamedev/neomalta/03_event.png?raw=true" style="display: block; margin: 8px; float: right; width: 400px;">
+            <br>
+            You can have a variable store an event's X and Y coordinates on the map, so I could have the game use a 'Parallel Process' trigger and have the game continually checking if Malta's X/Y position intersects
+            with the map coordinates of the 4 possible adjacent tiles around any given event. This seemed kinda shitty though, since I'd have to go back in and remember to tweak these hard-coded map coordinates if I ever 
+            decided to move the npc/object. Instead, I have each interaction key turn on a switch; this switch activates each npc to quickly assign their X and Y position to two variables, then increment and decrement 
+            both values by 1 to check if Malta's X/Y position is the same as these two coordinate variables. (So, for example, NPC1's position is 13, 56. I have them game decrement the Y by 1 to become 55, and then the 
+            game compares the two variables, NPC1's X/Y and Malta's X/Y. If Malta's X/Y is also 13, 55, this means she is north of the NPC, and should face south, and then the talking dialog may play.)
+            <br>
+            <br>
+            The problem with this solution (even though it's the one I'm going with) is that it requires a lot of variables and a lot of checking. That's O(n) in Big O notation, which isn't ideal, but I also don't 
+            expect there to be too many NPCs in one map at any given time. This is a jam game after all, and I'm willing to let the simplest solution be the one I go with here for expedience's sake. I'm setting an 
+            unofficial limit of 10 things Malta can talk/look/use in any given map, so I don't drown in X/Y variables (that's already 20 variables, sheesh!). I toyed with maybe some other ways to get text to play 
+            without necessarily requiring all these X/Y variables, like using the RPG commands to equip Malta with certain equipment that forces a text string to play from a Common Event when she wears it, and maybe
+            there is a better solution out there that I'm not seeing right now, but I need to keep things moving and this works, so... yay!
+            <br>
+            <br>
+            All this work was (obviously) necessary to get done and it's good I did it sooner rather than later, but I still don't feel like I've made particularly large strides towards finishing the game. I guess 
+            that'll be my focus for next time! Next entry will be all about mapping and adding sprites. Ciao!
+
+          </p>
+        </div>
+      </div>
+    </body>
+
+<!-- Mirrored from daikonet.neocities.org/subpages/devdiary/proj_neomalta by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 06 Oct 2025 09:33:29 GMT -->
+</html>
